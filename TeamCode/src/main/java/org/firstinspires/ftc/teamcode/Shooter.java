@@ -24,8 +24,8 @@ public class Shooter extends SubsystemBase {
     public Shooter(HardwareMap hardwareMap){
         shooter = new MotorEx(hardwareMap, "shooter");
         shooter2 = new MotorEx(hardwareMap, "shooter2");
-        shooter.setZeroPowerBehavior(Motor.ZeroPowerBehavior.BRAKE);
-        shooter2.setZeroPowerBehavior(Motor.ZeroPowerBehavior.BRAKE);
+        shooter.setZeroPowerBehavior(Motor.ZeroPowerBehavior.FLOAT);
+        shooter2.setZeroPowerBehavior(Motor.ZeroPowerBehavior.FLOAT);
         shooter.setRunMode(Motor.RunMode.RawPower);
         shooter2.setRunMode(Motor.RunMode.RawPower);
         shooter.setInverted(true);
